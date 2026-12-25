@@ -1,12 +1,5 @@
-- 👋 Hi, I’m @DivyanshJoshi102
-- 👀 I’m interested in creating websites for fun.
-- 🌱 I’m currently learning HTML and CSS
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hey, I'm Divyansh Joshi.
 
-<!---
-DivyanshJoshi102/DivyanshJoshi102 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+CS undergrad interested in Java, DSA, backend development and Spring Boot. I enjoy exploring software design and figuring out how things work under the hood.
+
+Usually found tinkering with Linux (CachyOS, Hyprland), playing chess, or exploring open source. Always up for learning something new and building something useful.
